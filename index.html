@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Frontdoor Web Co. builds clean, modern websites that help local businesses make a stronger first impression.">
+  <meta name="theme-color" content="#101714">
+  <title>Frontdoor Web Co. — A better first impression</title>
+  <style>
+    :root{--ink:#101714;--paper:#f4f2ec;--muted:#a9b2aa;--lime:#c9f36b;--line:rgba(255,255,255,.14);--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--paper);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+    nav{height:86px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:-.04em}.mark{width:34px;height:34px;border:1px solid var(--lime);border-radius:10px;display:grid;place-items:center;color:var(--lime);font-size:19px}
+    .navlinks{display:flex;align-items:center;gap:30px;color:#c3cbc4;font-size:13px}.navlinks a:hover{color:var(--lime)}
+    .pill{display:inline-flex;align-items:center;justify-content:center;background:var(--lime);color:var(--ink);padding:14px 20px;border-radius:999px;font-weight:750;font-size:13px;transition:transform .2s,background .2s}.pill:hover{transform:translateY(-2px);background:#d9ff87}
+    .hero{padding:105px 0 90px;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+    .eyebrow{display:flex;align-items:center;gap:10px;text-transform:uppercase;letter-spacing:.16em;font-size:10px;color:var(--lime);font-weight:800}.dot{width:7px;height:7px;border-radius:50%;background:var(--lime);box-shadow:0 0 16px var(--lime)}
+    h1{font-size:clamp(54px,7vw,88px);line-height:.98;letter-spacing:-.075em;margin:25px 0 24px;max-width:720px}h1 span{color:var(--lime)}
+    .lead{font-size:17px;line-height:1.7;color:#b5beb6;max-width:520px;margin:0 0 32px}.actions{display:flex;gap:13px;align-items:center;flex-wrap:wrap}.outline{border:1px solid var(--line);padding:13px 19px;border-radius:999px;font-size:13px;font-weight:650}.outline:hover{border-color:var(--lime)}
+    .visual{position:relative;min-height:410px;border:1px solid var(--line);border-radius:22px;padding:18px;background:linear-gradient(145deg,#1d2922,#131b17);overflow:hidden}
+    .visual:before{content:"";position:absolute;width:300px;height:300px;background:var(--lime);filter:blur(120px);opacity:.12;right:-100px;top:-80px}
+    .browser{position:relative;background:#f4f2ec;color:#152019;border-radius:12px;overflow:hidden;box-shadow:0 25px 70px #0006;transform:rotate(-2deg);margin:35px 8px}
+    .browserbar{height:34px;background:#e5e4dc;display:flex;align-items:center;padding:0 12px;gap:5px}.browserbar i{width:6px;height:6px;border-radius:50%;background:#9ca49a}
+    .mock{padding:28px 25px 30px;min-height:265px}.mocktop{display:flex;justify-content:space-between;align-items:center;font-size:8px;font-weight:800;letter-spacing:.08em}.mocklogo{font-size:12px}.mocknav{color:#677169}.mock h2{font-family:Georgia,serif;font-size:39px;line-height:.98;letter-spacing:-.05em;margin:35px 0 12px;max-width:280px}.mock p{font-size:9px;color:#667168;line-height:1.5;max-width:220px}.mockbtn{display:inline-block;margin-top:12px;background:#bde75c;padding:9px 13px;border-radius:2px;font-size:8px;font-weight:800}.mockfoot{display:flex;justify-content:space-between;border-top:1px solid #d8dbd1;margin-top:27px;padding-top:12px;font-size:7px;color:#6e786e}
+    .floatnote{position:absolute;right:15px;bottom:24px;background:var(--lime);color:#182016;padding:13px 16px;border-radius:10px;font-size:11px;font-weight:800;transform:rotate(3deg)}
+    .proof{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:23px 0;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#9ca79e;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+    section{padding:100px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:38px}.kicker{color:var(--lime);font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}.sectionhead h2{font-size:clamp(36px,5vw,55px);letter-spacing:-.06em;line-height:1;margin:14px 0 0;max-width:560px}.sectionhead p{color:#aab4ab;line-height:1.65;max-width:330px;font-size:14px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{border:1px solid var(--line);border-radius:16px;padding:27px;min-height:220px;background:linear-gradient(145deg,#18221c,#131a16)}.num{color:var(--lime);font-size:11px;font-weight:800}.card h3{font-size:21px;letter-spacing:-.04em;margin:34px 0 10px}.card p{color:#aab4ab;font-size:13px;line-height:1.65;margin:0}
+    .band{background:var(--paper);color:var(--ink);border-radius:22px;padding:55px;display:flex;justify-content:space-between;align-items:center;gap:30px}.band h2{font-size:clamp(34px,5vw,54px);line-height:1;letter-spacing:-.065em;margin:12px 0;max-width:620px}.band p{color:#59645a;max-width:450px;font-size:14px;line-height:1.6}.band .kicker{color:#58752a}
+    footer{padding:32px 0 40px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;color:#89948b;font-size:11px}
+    @media(max-width:760px){.wrap{width:min(100% - 34px,560px)}nav{height:72px}.navlinks a:not(.pill){display:none}.hero{grid-template-columns:1fr;padding:75px 0 60px;gap:38px}.visual{min-height:350px}.browser{margin:27px 2px}.mock{min-height:240px}.sectionhead{display:block}.sectionhead p{margin-top:18px}.cards{grid-template-columns:1fr}.card{min-height:185px}.card h3{margin-top:23px}.band{padding:32px 25px;display:block}.band .pill{margin-top:10px}section{padding:70px 0}footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#"><span class="mark">↗</span><span>FRONTDOOR <span style="color:var(--lime)">WEB CO.</span></span></a>
+      <div class="navlinks"><a href="#services">What we do</a><a href="#approach">Our approach</a><a class="pill" href="#contact">Let's talk <span style="margin-left:8px">↗</span></a></div>
+    </nav>
+    <main>
+      <div class="hero">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> Websites for ambitious local businesses</div>
+          <h1>A better first impression. <span>More doors opened.</span></h1>
+          <p class="lead">Your website should make it easy for people to understand what you do, trust your business, and take the next step. We build clean, modern websites that do exactly that.</p>
+          <div class="actions"><a class="pill" href="#contact">Build my website <span style="margin-left:9px">↗</span></a><a class="outline" href="#services">See what we do</a></div>
+        </div>
+        <div class="visual" aria-label="Illustration of a modern business website">
+          <div class="browser"><div class="browserbar"><i></i><i></i><i></i></div><div class="mock">
+            <div class="mocktop"><span class="mocklogo">YOUR BUSINESS.</span><span class="mocknav">ABOUT　 SERVICES　 CONTACT</span></div>
+            <h2>Good work deserves to be seen.</h2><p>A clear message. A confident look. A simple way for customers to reach you.</p><span class="mockbtn">LET'S GET STARTED ↗</span>
+            <div class="mockfoot"><span>BUILT AROUND YOUR BUSINESS</span><span>01 / 03</span></div>
+          </div></div>
+          <div class="floatnote">Made to move your business forward ↗</div>
+        </div>
+      </div>
+      <div class="proof"><span>Clear, thoughtful design</span><span>Built for mobile first</span><span>Focused on real enquiries</span><span>No unnecessary clutter</span></div>
+      <section id="services">
+        <div class="sectionhead"><div><div class="kicker">What we do</div><h2>Everything your first impression needs.</h2></div><p>Simple websites, thoughtfully made. We focus on the details that help customers feel confident choosing you.</p></div>
+        <div class="cards">
+          <article class="card"><div class="num">01 / DESIGN</div><h3>Look the part.</h3><p>A modern, professional design that reflects the quality of your work and makes your business easy to remember.</p></article>
+          <article class="card"><div class="num">02 / EXPERIENCE</div><h3>Make it effortless.</h3><p>Fast, mobile-friendly pages with clear information, straightforward navigation, and useful calls to action.</p></article>
+          <article class="card"><div class="num">03 / LAUNCH</div><h3>Get online.</h3><p>We help bring your website to life and make sure the important details are in place before it goes live.</p></article>
+        </div>
+      </section>
+      <section id="approach" style="padding-top:0">
+        <div class="band"><div><div class="kicker">A straightforward process</div><h2>Good websites. No unnecessary runaround.</h2><p>We start by understanding your business, shape the site around what your customers need, then work with you to get it ready for launch.</p></div><a class="pill" href="#contact">Start a conversation ↗</a></div>
+      </section>
+      <section id="contact" style="padding-top:20px">
+        <div class="sectionhead"><div><div class="kicker">Let's talk</div><h2>Your next customer could be one click away.</h2></div><p>Tell us a little about your business and what you'd like your website to do. We'll take it from there.</p></div>
+        <div class="actions"><a class="pill" href="mailto:hello@frontdoorweb.co?subject=Website%20enquiry">Email us about your website ↗</a><span style="color:#89948b;font-size:12px">Frontdoor Web Co. · A better first impression.</span></div>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> Frontdoor Web Co. All rights reserved.</span><span>Thoughtful websites for local business.</span></footer>
+  </div>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
